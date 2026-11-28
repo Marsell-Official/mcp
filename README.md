@@ -1,6 +1,6 @@
 # Marsell MCP
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/marsell-official-mcp-fbd6w1?v=1185f61d4ced8aeb3d79327f52e3d1ad)](https://m8ven.ai/mcp/marsell-official-mcp-fbd6w1?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/marsell-official-mcp-fbd6w1?v=1185f61d4ced8aeb3d79327f52e3d1ad)](https://m8ven.ai/mcp/marsell-official-mcp-fbd6w1?s=readme) [![Marsell MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.getmarsell/marsell/badges/score.svg)](https://glama.ai/mcp/connectors/com.getmarsell/marsell)
 
 [Marsell](https://getmarsell.com) is an AI for marketing, sales and content creation. Its hosted Model Context Protocol (MCP) server lets the AI you already use work with your Marsell projects.
 
