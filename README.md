@@ -60,6 +60,7 @@ Replace the placeholder with your own key through your client's secure credentia
 This repository is also a plugin package. It connects the same hosted server and adds a skill, [`skills/marsell/SKILL.md`](./skills/marsell/SKILL.md), that tells your agent how to work with Marsell.
 
 - **Any agent that reads skills:** `npx skills add Marsell-Official/mcp`
+- **Antigravity:** `agy plugin install https://github.com/Marsell-Official/mcp` (manifest in [`.antigravity-plugin/plugin.json`](./.antigravity-plugin/plugin.json) and [`mcp_config.json`](./mcp_config.json))
 - **VS Code:** [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522marsell%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%2F%2Fgetmarsell.com%2Fmcp%2522%257D)
 - **Gemini CLI:** `gemini extensions install https://github.com/Marsell-Official/mcp`
 - **Claude Code, Cursor and other plugin hosts:** the manifests are in [`.claude-plugin/`](./.claude-plugin/plugin.json), [`.cursor-plugin/`](./.cursor-plugin/plugin.json) and [`.mcp.json`](./.mcp.json).
@@ -73,8 +74,9 @@ Disclosure: every tool call goes to Marsell's hosted server at getmarsell.com, a
 ## What your AI can do
 
 - Read projects, brand information, market research, people, analytics, token balances and decisions waiting for you.
+- In MCP Apps hosts such as Antigravity, open Marsell's interactive view to review waiting approvals, create pictures, video clips and voices with your brand references, inspect agents and inbox conversations, and check this week's schedule.
 - With permission, answer decisions, update brand information, plan work and use Marsell's content, marketing and sales tools.
-- Create pictures: one at once, with its price in the answer, or several with a token quote first. Work with Marsell's chat on content, canvases and videos.
+- Create pictures, video clips, sound effects, voice-overs and series: inspect models and brand references first (`create_catalog`), make one picture with its price in the answer or several with a token quote first, and work with Marsell's chat on content, canvases and films.
 - Set up a business using the context and files your AI already has.
 - Pick up homework, one list of everything that needs your own logins, files or inbox, each job saying where it is done, and report its results to Marsell.
 - Send Marsell's messages on Reddit, X and LinkedIn from a separate browser profile signed in only to those three, one mission at a time at Marsell's pace, where you said yes to it in setup or Settings.

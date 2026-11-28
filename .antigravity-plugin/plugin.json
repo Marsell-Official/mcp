@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "marsell",
+  "displayName": "Marsell",
+  "version": "1.0.0",
+  "description": "Run your Marsell marketing, sales, and content projects: review approvals, create pictures, videos and voices, and steer agents in Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What needs my approval on Marsell this week?",
+    "Show my Marsell project overview and what moved this week",
+    "Read my brand voice and market research, then suggest what to work on next"
+  ],
+  "author": {
+    "name": "Marsell",
+    "url": "https://getmarsell.com"
+  },
+  "homepage": "https://docs.getmarsell.com/developers/mcp",
+  "repository": "https://github.com/Marsell-Official/mcp",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "sales",
+    "content",
+    "social-media",
+    "video",
+    "images"
+  ]
+}

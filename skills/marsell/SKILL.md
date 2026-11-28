@@ -26,6 +26,7 @@ Full guide: https://docs.getmarsell.com/developers/mcp
 - Start with `list_projects` when there are several, then `get_app` for the project's map: every place, every agent, and what waits for the owner. `get_overview` says where the project stands today.
 - Before saying what a card, a message or a page says, read it whole: `card_read`, `inbox_read`, `site_draft_read`.
 - Write in the brand's own voice. Read it first with `get_brand`.
+- For creating pictures, video clips, sound effects, or voice-overs, call `create_catalog` to see available models, token costs, and saved brand references, and `voices_read` for brand and stock voices.
 - A tool that spends tokens says so. Tell the user what it costs and go ahead only on their yes.
 - Use `answer_decision` only for what the user asked you to answer: it answers in the owner's name.
 
