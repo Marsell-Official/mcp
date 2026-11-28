@@ -74,7 +74,7 @@ Disclosure: every tool call goes to Marsell's hosted server at getmarsell.com, a
 
 - Read projects, brand information, market research, people, analytics, token balances and decisions waiting for you.
 - With permission, answer decisions, update brand information, plan work and use Marsell's content, marketing and sales tools.
-- Create pictures with a token quote first, and work with Marsell's chat on content, canvases and videos.
+- Create pictures: one at once, with its price in the answer, or several with a token quote first. Work with Marsell's chat on content, canvases and videos.
 - Set up a business using the context and files your AI already has.
 - Pick up homework, one list of everything that needs your own logins, files or inbox, each job saying where it is done, and report its results to Marsell.
 - Send Marsell's messages on Reddit, X and LinkedIn from a separate browser profile signed in only to those three, one mission at a time at Marsell's pace, where you said yes to it in setup or Settings.
