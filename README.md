@@ -28,7 +28,7 @@ Then run `/mcp`, select **marsell**, and choose **Authenticate**.
 
 ### Connect with an agent key
 
-In Marsell, open a project, go to **Agents → Your own AI**, and choose **Make a key**. Choose **Reads only**, or **Can act** if your agent should also change things and spend tokens. For missions only, choose **Make a missions key**: it can only take, report and give back missions, and record its timer. Copy the key when it is shown; it is only displayed once.
+In Marsell, open **Set up → Connections → Your own AI**, and choose **Make a key**. Choose **Reads only**, or **Can act** if your agent should also change things and spend tokens. For missions only, choose **Make a missions key**: it can only take, report and give back missions, and record its timer. Copy the key when it is shown; it is only displayed once.
 
 For Codex, set the environment variable in the shell that starts Codex:
 
@@ -79,7 +79,7 @@ Disclosure: every tool call goes to Marsell's hosted server at getmarsell.com, a
 - Create pictures, video clips, sound effects, voice-overs and series: inspect models and brand references first (`create_catalog`), make one picture with its price in the answer or several with a token quote first, and work with Marsell's chat on content, canvases and films.
 - Set up a business using the context and files your AI already has.
 - Pick up homework, one list of everything that needs your own logins, files or inbox, each job saying where it is done, and report its results to Marsell.
-- Send Marsell's messages on Reddit, X and LinkedIn from a separate browser profile signed in only to those three, one mission at a time at Marsell's pace, where you said yes to it in setup or Settings.
+- Send Marsell's messages on Reddit, X and LinkedIn from a separate browser profile signed in only to those three, one mission at a time at Marsell's pace, where you said yes to it in setup or in Set up → On its own.
 
 The tools available depend on your permissions. Your client can discover the current list through MCP `tools/list`; the [full documentation](https://docs.getmarsell.com/developers/mcp) describes the tools and their approval requirements.
 
@@ -97,7 +97,7 @@ Homework does not create a background schedule by itself. If you want recurring 
 
 **Reads only** lets your AI inspect information. **Can act** also allows supported changes and actions that can spend tokens. Tool-specific approval requirements still apply, and Marsell checks your current account role on every call. Team and organisation access follows your Marsell permissions.
 
-You can disconnect an OAuth app or revoke a key under **Agents → Your own AI → Connected apps and keys**. Account, plan and token requirements apply to the hosted service.
+You can disconnect an OAuth app or revoke a key under **Set up → Connections → Your own AI → Connected apps and keys**. Apps and keys belong to your whole Marsell account, so disconnecting or revoking one cuts it off in every project. Account, plan and token requirements apply to the hosted service.
 
 ## Troubleshooting
 

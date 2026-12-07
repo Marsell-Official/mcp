@@ -17,7 +17,7 @@ Marsell is an AI for marketing, sales and content creation. For each business, c
 Add Marsell's remote MCP server: `https://getmarsell.com/mcp` (Streamable HTTP).
 
 - **OAuth:** choose OAuth, sign in to Marsell, and review the permissions before pressing **Allow**.
-- **Agent key:** the owner makes one in Marsell under a project's **Agents → Your own AI**, choosing **Reads only** or **Can act**. Keep it in the client's secure credential settings, never in a file or a chat.
+- **Agent key:** the owner makes one in Marsell under **Set up → Connections → Your own AI** (a key works in every project of the account), choosing **Reads only** or **Can act**. Keep it in the client's secure credential settings, never in a file or a chat.
 
 Full guide: https://docs.getmarsell.com/developers/mcp
 
