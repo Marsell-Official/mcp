@@ -63,7 +63,7 @@ This repository is also a plugin package. It connects the same hosted server and
 - **Antigravity:** `agy plugin install https://github.com/Marsell-Official/mcp` (manifest in [`.antigravity-plugin/plugin.json`](./.antigravity-plugin/plugin.json) and [`mcp_config.json`](./mcp_config.json))
 - **VS Code:** [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522marsell%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%2F%2Fgetmarsell.com%2Fmcp%2522%257D)
 - **Gemini CLI:** `gemini extensions install https://github.com/Marsell-Official/mcp`
-- **Claude Code, Cursor and other plugin hosts:** the manifests are in [`.claude-plugin/`](./.claude-plugin/plugin.json), [`.cursor-plugin/`](./.cursor-plugin/plugin.json) and [`.mcp.json`](./.mcp.json).
+- **Claude Code, Grok Build (formerly Cursor) and other plugin hosts:** the manifests are in [`.claude-plugin/`](./.claude-plugin/plugin.json), [`.cursor-plugin/`](./.cursor-plugin/plugin.json) and [`.mcp.json`](./.mcp.json).
 
 ### Hermes Agent
 
